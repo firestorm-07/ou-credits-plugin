@@ -1,0 +1,23 @@
+{
+  "name": "ou-credits",
+  "version": "1.0.0",
+  "description": "OpenUncensored credits balance display for OpenCode",
+  "exports": {
+    ".": "./server.ts",
+    "./tui": "./tui.tsx"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@opencode/plugin": "^2.5.1",
+    "@opentui/core": "^0.9.17",
+    "@opentui/solid": "^0.9.17",
+    "solid-js": "^1.9.20"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  }
+}
