@@ -22,10 +22,11 @@ OU: $44.26 ░░░░░░░░░░ 0% used ($0.01 of $44.27)
 
 | Balance | Color | Meaning |
 |---------|-------|---------|
-| > $2.00 | Green | Normal |
-| $0.50 - $2.00 | Yellow | "credits running low" |
-| < $0.50 | Red | "credits low!" |
-| < $0.10 | Red | "credits exhausted!" |
+| > $20 | Green | Normal |
+| $10 - $20 | Yellow | "credits running low" at $10 |
+| < $10 | Red | High alert |
+| < $5 | Red | "credits low!" |
+| < $1 | Red | "credits exhausted!" |
 
 ## Installation
 

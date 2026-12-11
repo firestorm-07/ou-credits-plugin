@@ -24,8 +24,8 @@ function readCache(): CreditData | null {
 }
 
 function balanceColor(remaining: number): string {
-  if (remaining <= 0.5) return "#ef4444"
-  if (remaining <= 2) return "#f59e0b"
+  if (remaining <= 10) return "#ef4444"
+  if (remaining <= 20) return "#f59e0b"
   return "#22c55e"
 }
 
@@ -37,9 +37,9 @@ function bar(remaining: number, total: number, width: number = 10): string {
 }
 
 function warnLabel(remaining: number): string {
-  if (remaining <= 0.1) return " credits exhausted!"
-  if (remaining <= 0.5) return " credits low!"
-  if (remaining <= 2) return " credits running low"
+  if (remaining <= 1) return " credits exhausted!"
+  if (remaining <= 5) return " credits low!"
+  if (remaining <= 10) return " credits running low"
   return ""
 }
 
